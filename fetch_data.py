@@ -60,7 +60,7 @@ def fetch_rates(api_key, start, end):
 
 
 def sample_rates():
-    """Fixed synthetic values; never present them as TCMB observations."""
+    """Made-up values for trying the app without an API key."""
     weekly = pd.date_range("2025-01-03", periods=8, freq="W-FRI")
     monthly = pd.to_datetime(["2024-12-31", "2025-01-31"])
     return pd.DataFrame({

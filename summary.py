@@ -31,7 +31,7 @@ def latest_changes(data):
 
 
 def rate_summary(changes):
-    """Deterministic fallback based on the calculated values."""
+    """Plain-text summary used when there is no Gemini key."""
     sentences = []
     for _, row in changes.iterrows():
         change = row["Change (bp)"]
